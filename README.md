@@ -72,13 +72,14 @@ BCA Final Year | Aspiring Software Developer
 
 ## 📸 Screenshots
 
+## 📸 Screenshots
+
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/7f332969-235f-486b-9088-6152adfbab08" width="250">
-  <img src="https://github.com/user-attachments/assets/3b4e9acf-f01b-459a-8c8b-ba3c6be9c22c" width="250">
+  <img src="https://github.com/user-attachments/assets/2d0d9197-bece-4e49-8440-44db1fdcf160" width="250">
+  <img src="https://github.com/user-attachments/assets/d281804e-a0ce-40fd-b2b3-bf8971e11be2" width="250">
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/f5737001-6127-4788-b61a-14660941ebc9" width="250">
-  <img src="https://github.com/user-attachments/assets/252b8379-177e-4487-875c-5bffac52d459" width="250">
+  <img src="https://github.com/user-attachments/assets/d3333d10-1ddc-44c4-aa15-454267065454" width="250">
+  <img src="https://github.com/user-attachments/assets/b7e7fcad-142b-4ec2-8699-bf419ffcd1fa" width="250">
 </p>
-
